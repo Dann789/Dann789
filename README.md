@@ -36,7 +36,6 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=godot" height="60" alt="godot logo"  />
 </div>
-<img src="https://github.com/user-attachments/assets/34d0c63d-106a-43e2-921b-435ab4477359"/>
 
 # 📊 GitHub Stats:
 <div align="left">
