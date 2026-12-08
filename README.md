@@ -2,7 +2,7 @@
 
 # 💫 About Me:
 <h3>Hi 👋! My name is Wildan</h3>
-👨‍🎓Fresh Graduate of Information Technology Department (Business Information System)<br>👨‍💻Currently learning about Golang and Flutter<br>🎮Interested in AI, Machine Learning, Game, and software development
+👨‍🎓Fresh Graduate of Information Technology Department (Business Information System)<br>👨‍💻Currently learning about Golang and Flutter<br>🎮Interested in Software Development (Web & Mobile)
 
 # 💻 Tech Stack:
 <div align="left">
