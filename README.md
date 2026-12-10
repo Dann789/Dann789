@@ -1,16 +1,14 @@
 <img src="https://raw.githubusercontent.com/Dann789/Dann789/output/snake.svg" alt="Snake animation" />
 
 # 💫 About Me:
-<h3>Hi 👋! My name is Wildan</h3>
-👨‍🎓Fresh Graduate of Information Technology Department (Business Information System)<br>👨‍💻Currently learning about Golang and Flutter<br>🎮Interested in Software Development (Web & Mobile)
+<h3>Hi 👋! My name is Wildan Rama</h3>
+👨‍🎓Fresh Graduate of Information Technology Department (Business Information System)<br>👨‍💻Currently learning about Golang and Flutter<br>🎮Interested in Software Development (Web, Mobile, and Game)
 
 # 💻 Tech Stack:
 <div align="left">
   <img src="https://skillicons.dev/icons?i=php" height="60" alt="php logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=js" height="60" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=dart" height="60" alt="dart logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
   <img width="12" />
