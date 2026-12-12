@@ -55,8 +55,6 @@
   />
 </div>
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Dann789&theme=0)](https://git-wrapped.com/profiles/Dann789)
-
 # 🤝 Connect With Me:
 <a href="https://linkedin.com/in/muhammad-wildan-ramadhana" target="blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" /></a>
 <a href="" target="blank"><img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo" /></a>
