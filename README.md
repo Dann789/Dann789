@@ -1,62 +1,34 @@
-<img src="https://raw.githubusercontent.com/Dann789/Dann789/output/snake.svg" alt="Snake animation" />
+<p>
+  <a href="https://dann789.github.io">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=dann789&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F116614259%3Fu%3D08aeb7517083fa8b0afa13a5109b018e07f02f3f%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=dann789&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F116614259%3Fu%3D08aeb7517083fa8b0afa13a5109b018e07f02f3f%26v%3D4&amp;mode=light" alt="dann789 — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-# 💫 About Me:
-<h3>Hi 👋! My name is Wildan Rama</h3>
-👨‍🎓Fresh Graduate of Information Technology Department (Business Information System)<br>👨‍💻Currently learning about Golang and Flutter<br>🎮Interested in Software Development (Web, Mobile, and Game)
+<p>
+  <a href="https://dann789.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=dann789&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=dann789&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=light" alt="dann789.github.io" height="32"></picture></a>
+  <a href="https://github.com/dann789"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=dann789&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=dann789&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=light" alt="@dann789" height="32"></picture></a>
+  <a href="https://github.com/Dann789/web-quest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=dann789&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=web-quest&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=dann789&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=web-quest&amp;mode=light" alt="web-quest" height="32"></picture></a>
+  <a href="https://github.com/dann789?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=dann789&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=dann789&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-# 💻 Tech Stack:
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=php" height="60" alt="php logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="60" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="60" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="60" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=next" height="60" alt="next js logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=elysia" height="60" alt="elysia js logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=express" height="60" alt="express logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=laravel" height="60" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=golang" height="60" alt="golang logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=flutter" height="60" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=prisma" height="60" alt="prisma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="60" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="60" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=godot" height="60" alt="godot logo"  />
-</div>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=dann789&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=dann789&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-# 📊 GitHub Stats:
-<div align="left">
-  <img
-    src="https://github-statspro.vercel.app/api/stats/dann789?theme=github_dark"
-    alt="Stats Card" height="250"
-  />
-  <img
-    src="https://github-statspro.vercel.app/api/languages/dann789?theme=github_dark&layout=default"
-    alt="Languages Card" height="250"
-  />
-  <img
-    src="https://github-statspro.vercel.app/api/streak/dann789?theme=github_dark"
-    alt="Streak Card" 
-  />
-</div>
+<p>
+  <a href="https://github.com/Dann789/web-quest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=dann789&amp;skin=blueprint-cad&amp;i=0&amp;r=web-quest&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=dann789&amp;skin=blueprint-cad&amp;i=0&amp;r=web-quest&amp;mode=light" alt="web-quest" width="49%"></picture></a>&nbsp;<a href="https://github.com/Dann789/simas_web"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=dann789&amp;skin=blueprint-cad&amp;i=1&amp;r=simas_web&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=dann789&amp;skin=blueprint-cad&amp;i=1&amp;r=simas_web&amp;mode=light" alt="simas_web" width="49%"></picture></a>
+</p>
 
-# 🤝 Connect With Me:
-<a href="https://linkedin.com/in/muhammad-wildan-ramadhana" target="blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" /></a>
-<a href="" target="blank"><img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo" /></a>
-<a href="https://www.hackerrank.com/wildan_rama2004" target="blank"><img src="https://img.shields.io/static/v1?message=HackerRank&logo=hackerrank&label=&color=2EC866&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="hackerrank logo" /></a>
-<a href="mailto:wildan.rama2004@gmail.com" target="blank"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo" /></a>
+<p>
+  <a href="https://github.com/Dann789/simas_mobile"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=dann789&amp;skin=blueprint-cad&amp;i=2&amp;r=simas_mobile&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=dann789&amp;skin=blueprint-cad&amp;i=2&amp;r=simas_mobile&amp;mode=light" alt="simas_mobile" width="49%"></picture></a>&nbsp;<a href="https://github.com/Dann789/surveyku-polinema"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=dann789&amp;skin=blueprint-cad&amp;i=3&amp;r=surveyku-polinema&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=dann789&amp;skin=blueprint-cad&amp;i=3&amp;r=surveyku-polinema&amp;mode=light" alt="surveyku-polinema" width="49%"></picture></a>
+</p>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=dann789&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=dann789&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
+
+<p>
+  <a href="https://github.com/dann789"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=dann789&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=dann789&amp;skin=blueprint-cad&amp;mode=light" alt="dann789's contribution space shooter" width="100%"></picture></a>
+</p>
+
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
